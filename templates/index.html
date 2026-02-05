@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>image Demo</title>
+</head>
+<body>
+    <h1>Image</h1>
+    <a href ="{% url 'upload'%}">upload</a>
+    <a href ="{% url 'profile'%}">profile</a>
+    <hr>
+    {%if messages%}
+    <ul>
+    {% for message in messages%}
+    <li>{{message}}</li>
+    {% endfor%}
+    </ul>
+    {%endif%}
+    {% block content %}
+    {% endblock %}
+</body>
+</html>

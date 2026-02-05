@@ -1,0 +1,12 @@
+{% extends "index.html"%}
+{%block content%}
+<h2>View</h2>
+<ul>
+    {%for p in profile%}
+    <li>{{p.name}}<br>
+        <img src= "{{p.image.url}}"width="200">
+    </li>
+    {%endfor%}
+    <ul>
+
+{%endblock%}
